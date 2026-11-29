@@ -21,7 +21,7 @@ java {
 
 dependencies {
 
-    implementation 'org.apache.jena:apache-jena-libs:6.2.0'
+    implementation 'org.apache.jena:apache-jena-libs:6.3.0'
 
     constraints {
         implementation('org.bouncycastle:bcprov-jdk18on:1.87') {
@@ -46,7 +46,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-aspectj'
     implementation 'org.springframework.boot:spring-boot-starter-graphql'
 
-    implementation 'org.apache.jena:apache-jena-libs:6.2.0'
+    implementation 'org.apache.jena:apache-jena-libs:6.3.0'
     implementation 'org.apache.jena:jena-querybuilder:6.3.0'
     implementation 'org.apache.jena:jena-fuseki-main:6.3.0'
 
