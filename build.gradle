@@ -48,7 +48,7 @@ dependencies {
 
     implementation 'org.apache.jena:apache-jena-libs:6.2.0'
     implementation 'org.apache.jena:jena-querybuilder:6.3.0'
-    implementation 'org.apache.jena:jena-fuseki-main:6.2.0'
+    implementation 'org.apache.jena:jena-fuseki-main:6.3.0'
 
     implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.23.0'
 
