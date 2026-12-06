@@ -35,7 +35,7 @@ dependencies {
         }
     }
     
-    def springBootBom = platform("org.springframework.boot:spring-boot-dependencies:4.1.2")
+    def springBootBom = platform("org.springframework.boot:spring-boot-dependencies:4.2.0")
     implementation springBootBom
     testImplementation springBootBom
 
